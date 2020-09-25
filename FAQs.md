@@ -1,0 +1,2 @@
+Q. Why is the word 'naive' used in the title?
+A. There are many interdependent factors that influence the demand for grid-delivered electricity. The word 'naive' makes it clear that the assumptions driving the model results and are likely to be incorrect. 
