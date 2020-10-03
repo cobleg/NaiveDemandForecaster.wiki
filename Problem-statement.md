@@ -2,4 +2,8 @@ The problem in focus is the long-term demand for grid-delivered electricity. The
 
 The advent of solar photovoltaic (PV) electricity generation technology has eliminated the public health problem. With this technology, it is now technically feasible to locate solar PV electricity generation systems at the point of electricity consumption in many (if not most load centres). Coupled with contemporary battery technology, off-grid electricity supply technology poses a significant threat to the financial sustainability of the electricity grid. The business model of the electricity grid requires an overhaul.
 
-Our challenge is to identify the primary sources of risk to the long-term sustainability of the electricity grid. All possible risks should be considered and the means to calculate the probability of those risks being realised over time. Of course, context is important when considering these risks, so a scenario-based 'what-if' approach is required. 
+Our challenge is to forecast the long-term demand for grid-delivered electricity. All actual and possible risks to long-term electricity grid demand should be able to be considered and the means to calculate the probability of those risks being realised over time. Of course, context is important when considering these risks, so a scenario-based 'what-if' approach is required. 
+
+Core questions:
+1. What is the long-term demand for grid-delivered electricity?
+2. What causal factors will influence the long-term demand?
